@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Caixa Registradora</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Caixa Registradora</h1>
+
+    <form id="itemForm" class="item-form" autocomplete="off">
+      <input type="text" id="name" placeholder="Nome do item" required />
+      <input type="number" id="price" placeholder="Preço (ex: 9.90)" min="0" step="0.01" required />
+      <input type="number" id="qty" placeholder="Qtd" min="1" step="1" value="1" required />
+      <button type="submit" class="btn">Adicionar</button>
+    </form>
+
+    <ul id="cartList" class="cart-list"></ul>
+
+    <div class="totals">
+      <div>Subtotal: <span id="subtotal">R$ 0,00</span></div>
+      <div>Imposto (10%): <span id="tax">R$ 0,00</span></div>
+      <div class="total-line">Total: <span id="total">R$ 0,00</span></div>
+    </div>
+
+    <div class="payment">
+      <input type="number" id="paid" placeholder="Pago (R$)" min="0" step="0.01" />
+      <button id="finishBtn" class="btn primary">Finalizar</button>
+      <button id="clearBtn" class="btn ghost">Limpar</button>
+    </div>
+    <div id="changeBox" class="change"></div>
+
+    <pre id="receiptBox" class="receipt"></pre>
+  </main>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
